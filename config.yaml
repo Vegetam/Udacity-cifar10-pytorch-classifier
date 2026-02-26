@@ -1,0 +1,37 @@
+# config.yaml — project-wide hyperparameters and paths
+
+data:
+  root: "./data"
+  batch_size: 64
+  num_workers: 2
+  image_size: 32
+
+model:
+  num_classes: 10
+  dropout_rate: 0.4
+
+training:
+  epochs: 25
+  learning_rate: 0.001
+  weight_decay: 1.0e-4
+  scheduler: cosine_annealing
+  seed: 42
+
+paths:
+  models: "./models"
+  reports: "./reports"
+  figures: "./reports/figures"
+  best_model: "./models/cifar10_best.pth"
+  final_model: "./models/cifar10_final.pth"
+
+classes:
+  - airplane
+  - automobile
+  - bird
+  - cat
+  - deer
+  - dog
+  - frog
+  - horse
+  - ship
+  - truck
