@@ -3,7 +3,7 @@
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.x-EE4C2C.svg)](https://pytorch.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF.svg)](https://github.com/yourusername/cifar10-pytorch-classifier/actions)
+[![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF.svg)](https://github.com/Vegetam/cifar10-pytorch-classifier/actions)
 [![Accuracy](https://img.shields.io/badge/Test%20Accuracy-~72%25-brightgreen.svg)](#results)
 
 A clean, production-style PyTorch project for image classification on the CIFAR-10 benchmark.  
@@ -136,7 +136,7 @@ cifar10-pytorch-classifier/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/cifar10-pytorch-classifier.git
+git clone https://github.com/Vegetam/cifar10-pytorch-classifier.git
 cd cifar10-pytorch-classifier
 
 # 2. (Optional) Create a virtual environment
@@ -306,6 +306,7 @@ Please run `pytest tests/` before submitting.
 ## 📄 License
 
 MIT License — see [LICENSE](LICENSE) for details.
+
 
 ---
 
