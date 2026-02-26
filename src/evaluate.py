@@ -8,7 +8,6 @@ from typing import Dict, Tuple
 
 import torch
 import torch.nn as nn
-import numpy as np
 from torch.utils.data import DataLoader
 
 from src.data_loader import CLASSES
@@ -36,20 +35,20 @@ def evaluate(
     model.eval()
 
     correct = 0
-    total   = 0
+    total = 0
     class_correct = [0] * len(CLASSES)
-    class_total   = [0] * len(CLASSES)
+    class_total = [0] * len(CLASSES)
 
     with torch.no_grad():
         for images, labels in test_loader:
             images, labels = images.to(device), labels.to(device)
 
             # Get predictions
-            outputs   = model(images)                       # (batch, 10) softmax
+            outputs = model(images)                         # (batch, 10) softmax
             _, predicted = torch.max(outputs, dim=1)
 
             # Overall accuracy
-            total   += labels.size(0)
+            total += labels.size(0)
             correct += (predicted == labels).sum().item()
 
             # Per-class accuracy
@@ -73,7 +72,7 @@ def print_results(overall_acc: float, per_class_acc: Dict[str, float]) -> None:
     """Pretty-prints evaluation results to stdout."""
     print("\n" + "=" * 40)
     print(f"  Overall Test Accuracy : {overall_acc:.2f}%")
-    print(f"  Minimum Required      : 45.00%")
+    print("  Minimum Required      : 45.00%")
     status = "✓  PASS" if overall_acc >= 45 else "✗  FAIL"
     print(f"  Status                : {status}")
     print("=" * 40)

@@ -4,7 +4,6 @@ train.py
 Training loop, loss tracking, and model checkpointing.
 """
 
-import os
 import time
 from typing import List, Tuple
 
@@ -12,8 +11,6 @@ import torch
 import torch.nn as nn
 import torch.optim as optim
 from torch.utils.data import DataLoader
-
-from src.model import Model
 
 
 def train_one_epoch(

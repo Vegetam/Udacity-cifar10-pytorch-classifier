@@ -13,7 +13,7 @@ from typing import Tuple
 
 # CIFAR-10 dataset statistics (pre-computed)
 CIFAR10_MEAN = (0.4914, 0.4822, 0.4465)
-CIFAR10_STD  = (0.2023, 0.1994, 0.2010)
+CIFAR10_STD = (0.2023, 0.1994, 0.2010)
 
 CLASSES = (
     "airplane", "automobile", "bird", "cat", "deer",
@@ -113,5 +113,5 @@ def denormalize(tensor: torch.Tensor) -> torch.Tensor:
         Denormalized tensor, values clamped to [0, 1].
     """
     mean = torch.tensor(CIFAR10_MEAN).view(3, 1, 1)
-    std  = torch.tensor(CIFAR10_STD).view(3, 1, 1)
+    std = torch.tensor(CIFAR10_STD).view(3, 1, 1)
     return (tensor * std + mean).clamp(0, 1)

@@ -9,8 +9,6 @@ from typing import List
 import torch
 import matplotlib.pyplot as plt
 import matplotlib.patches as mpatches
-import numpy as np
-
 from src.data_loader import CLASSES, denormalize
 
 
@@ -128,7 +126,7 @@ def plot_predictions(
         ax.axis("off")
 
     correct_patch = mpatches.Patch(color="green", label="Correct")
-    wrong_patch   = mpatches.Patch(color="red",   label="Wrong")
+    wrong_patch = mpatches.Patch(color="red", label="Wrong")
     fig.legend(handles=[correct_patch, wrong_patch], loc="lower center",
                ncol=2, fontsize=10, bbox_to_anchor=(0.5, -0.02))
 

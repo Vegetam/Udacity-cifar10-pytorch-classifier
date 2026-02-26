@@ -14,27 +14,27 @@ import os
 import torch
 
 from src.data_loader import get_dataloaders, CLASSES
-from src.model       import Model
-from src.train       import train
-from src.evaluate    import evaluate, print_results
-from src.visualize   import plot_loss_curve, plot_sample_images, plot_predictions
+from src.model import Model
+from src.train import train
+from src.evaluate import evaluate, print_results
+from src.visualize import plot_loss_curve, plot_sample_images, plot_predictions
 
 
 def parse_args():
     p = argparse.ArgumentParser(description="CIFAR-10 CNN Classifier")
-    p.add_argument("--epochs",     type=int,   default=25,    help="Number of training epochs")
-    p.add_argument("--batch-size", type=int,   default=64,    help="Mini-batch size")
-    p.add_argument("--lr",         type=float, default=0.001, help="Learning rate")
-    p.add_argument("--wd",         type=float, default=1e-4,  help="Weight decay (L2)")
-    p.add_argument("--data-dir",   type=str,   default="./data")
-    p.add_argument("--model-path", type=str,   default="models/cifar10_best.pth")
-    p.add_argument("--workers",    type=int,   default=2)
+    p.add_argument("--epochs", type=int, default=25, help="Number of training epochs")
+    p.add_argument("--batch-size", type=int, default=64, help="Mini-batch size")
+    p.add_argument("--lr", type=float, default=0.001, help="Learning rate")
+    p.add_argument("--wd", type=float, default=1e-4, help="Weight decay (L2)")
+    p.add_argument("--data-dir", type=str, default="./data")
+    p.add_argument("--model-path", type=str, default="models/cifar10_best.pth")
+    p.add_argument("--workers", type=int, default=2)
     return p.parse_args()
 
 
 def main():
     args = parse_args()
-    os.makedirs("models",          exist_ok=True)
+    os.makedirs("models", exist_ok=True)
     os.makedirs("reports/figures", exist_ok=True)
 
     # ── Device ─────────────────────────────────────────────────────────
